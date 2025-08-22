@@ -1,4 +1,4 @@
-# LR: Self-Derived Multi-Modal Knowledge Distillation for Real-time Road Crack Detection
+# Self-Derived Multi-Modal Knowledge Distillation for Real-time Road Crack Detection
 
 ## Training
 
